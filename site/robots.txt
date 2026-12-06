@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://igunbans.com/sitemap.xml
